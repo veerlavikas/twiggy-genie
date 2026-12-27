@@ -1,0 +1,24 @@
+# Java / Maven
+backend/target/
+*.jar
+*.class
+
+# Env & secrets
+.env
+backend/.env
+frontend/.env
+
+# Node / Expo
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+
+# Eval artifacts
+evals/results.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
